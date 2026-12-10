@@ -1,9 +1,24 @@
 {
   "schema": "pipelinenews.bbc-rss.v1",
-  "checked_at": "2026-12-09T17:54:41.692566+00:00",
-  "last_success_at": "2026-12-09T17:54:41.692566+00:00",
+  "checked_at": "2026-12-10T07:37:08.512247+00:00",
+  "last_success_at": "2026-12-10T07:37:08.512247+00:00",
   "status": "ok",
   "items": [
+    {
+      "id": "bbc:c9ly4pr4yg4ro",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4pr4yg4ro",
+      "headline": "Solar farm approved for Pride and Prejudice site",
+      "publisher": "BBC News",
+      "source_published_at": "2026-12-10T06:25:06+00:00",
+      "first_observed_at": "2026-12-10T07:37:08.512247+00:00",
+      "last_seen_at": "2026-12-10T07:37:08.512247+00:00",
+      "feed_urls": [
+        "https://feeds.bbci.co.uk/news/england/wiltshire/rss.xml"
+      ],
+      "repd_ref": null,
+      "binding_status": "UNMATCHED_REQUIRES_REVIEW",
+      "eligible_for_project_signal": false
+    },
     {
       "id": "bbc:cm9w9enw7kvdo",
       "url": "https://www.bbc.co.uk/news/articles/cm9w9enw7kvdo",
@@ -11,7 +26,7 @@
       "publisher": "BBC News",
       "source_published_at": "2026-12-09T11:40:24+00:00",
       "first_observed_at": "2026-12-09T17:54:41.692566+00:00",
-      "last_seen_at": "2026-12-09T17:54:41.692566+00:00",
+      "last_seen_at": "2026-12-10T07:37:08.512247+00:00",
       "feed_urls": [
         "https://feeds.bbci.co.uk/news/england/north_yorkshire/rss.xml"
       ],
@@ -26,7 +41,7 @@
       "publisher": "BBC News",
       "source_published_at": "2026-12-09T06:19:52+00:00",
       "first_observed_at": "2026-12-09T17:54:41.692566+00:00",
-      "last_seen_at": "2026-12-09T17:54:41.692566+00:00",
+      "last_seen_at": "2026-12-10T07:37:08.512247+00:00",
       "feed_urls": [
         "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml"
       ],
@@ -177,187 +192,187 @@
       "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "5c6e1b61a6fcb05504efe3622770659a86d09d074a61a05296c4478bad90807a"
+      "sha256": "27f93e66902edd8ee44e5356f5a24ab0b110cf35b4d294a902505f30dd621f7e"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "ea7d614ce39415999b663d0d4dc4690e0a7dcfa8aab97b1f7947505a98944f9a"
+      "sha256": "aa5e8f5149797620ddcedeee0c81776a17d52b11580dddf559970d51021d365e"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "f7f05eed0cbb40e938a28259d778c8a677be3735dc9c0f00eeca120c8a30748b"
+      "sha256": "1da9e20de57cd2cde85f04660f55cd7ccf29863b93d0d6cc3dcacc52856cd6e3"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "34aa3f8c1eb3445c71ef8dac301ce42f53174ea2096ad0d88bff0757450ec25e"
+      "sha256": "118fb7738f89aa9f3a27f599531944d832c3a0131bf7189ebb711b045ffb051a"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "ca1ed0bd91f22d254365a6655d6f3921f75cd48d8fbb82692667ff0ddd3283d3"
+      "sha256": "e1c180ed2a0b763fe826d0b7e99aeb85871796178a68ed7f01aeb335cc530d56"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "927d294ef3ced324d1794b44eb78f9c0bdc3a0f6d4ca85eddc5fc7dbe39ae204"
+      "sha256": "96c4416e1cc8c15382860281532416f28ebe80fd536b64eda582e0cae8e33fce"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "30967c984255a5ca5b1b315e835d44a2c0d403b426b4edbb5951aa559f5fc1d5"
+      "sha256": "56b189fa7d0976e956348ef232cfdf0a0a6cf07c3b6c0636e262a12c3dcbe46b"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/lincolnshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "6eed01c0e4b5de0c8a8c4f875e5dc70bcce41cc0840b46ec3312f76d913f240a"
+      "sha256": "a70ca04dd6dd74d15a58c0e270fb190e157c4910b3dcbcb1e520f0e470170aae"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
       "status": "ok",
       "items": 1,
-      "sha256": "691a2234cc8f008ec7237591c87218ba10e084bbc8360377364476430f33bee3"
+      "sha256": "3d9d46d11da22d597ff6a7217cd022cfe1ea1809b48aa62858d1fd96a15c0017"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "1647fc229466f3343c5068a2691c100428eaca631f4d62cdea49e47005f99d94"
+      "sha256": "d2eea38dc88b8cab919b1a7698601a15d4a9f051aa6dff04e4e9b61a879a2c99"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "9448981c50a5ff93d8af88d5633268c74ea685fbef08fa19d3fcb92cfbecf344"
+      "sha256": "56b46f564f6f72f03105a3eca48562f9a447207b02641c5a02681b8a517d3be3"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "e3a8cfaedcde6c3ccf741274af3d28bddd295568eb24b4917c13303d67d3920f"
+      "sha256": "8516ed06eb879286179cc3fa2b778e703e662970f60806af6a9236296e2cd4da"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/essex/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "5ce59df7580f87084d9d3afdba7cb4dc2c17a4cfc505bf9c24a479d08d1a9fd4"
+      "sha256": "43df79f21b9fa5f48c5f77c92a4f6dab14707de670c4fa21fc2c21391e1cceab"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "02878f1bdf1a6674e5fb42fa214e135a80e2ed61af89062c9eece87fc3fd2506"
+      "sha256": "b633711c12b6c21a8ba693c3992de90b25039f10b9271293492d01c07d34904a"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "7737448648a21f33ead3e2297b1a85790c365cb2891d8dd76212f1a2cd2023f3"
+      "sha256": "d0baa8cc49045463f4a061bd590f64dd6e3cc6128e8244c32780c4ce06d7289c"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/wiltshire/rss.xml",
       "status": "ok",
-      "items": 0,
-      "sha256": "2fd34f4b04eb078facbef1cdd4107ec1ebb1ff505ecf2d1c03691f7f3d45351a"
+      "items": 1,
+      "sha256": "5f64e1c3bf13bcfe23536470a1e2e472a554428d7daa52415b49dc4af5ab9ed3"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/somerset/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "86e84923440c6961501bc0242be14ff7552508f7b2f606325f8ec44775937a22"
+      "sha256": "53cf2b837ddfb550941e04d8fa9b1fb71009b67e3215cbeec4be39c0dd6aa3eb"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "88fb55d69881dd585f01f8d8d5173513542fc3326aa1970525c698bec07d2fbf"
+      "sha256": "6c537099cfd46ed2341fa885138e39f1c0f53f03237de495a55522144cb6ff3b"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "3a1e5a3f602ec0f857da23026947348da40f46ee55b79bcffb79d25331f530ff"
+      "sha256": "47c83986a739ee55840ca4d661b07100c1084b76373d141f10c3a6ab3717de25"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/lancashire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "0a57af16404d2628d4faf9ae2c3c2052a5bf1de844b77fc09d3a1c2d0e441010"
+      "sha256": "203d42ee3bb933684c6eec461166f3b663a607be84dff850b92ba4aaa55638eb"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/cumbria/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "3b4d9a626dfd1d699182c9f44a2a2e09b6ac60c42ff79674b3e79ef5b709f751"
+      "sha256": "f3a1b3f7972790aa396c066ef2376fef9d1de32ad505c1139a23caf98e99dfe0"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/tees/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "05c6b4bbd57f3c4be225bd96591b85e23fedb09ccff84ef3248cc8d6b3b4fe46"
+      "sha256": "79804c81586ad210bbf01e4512a9b59c9bc9a706790cc536a119f4cc563a2ff5"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/north_yorkshire/rss.xml",
       "status": "ok",
       "items": 1,
-      "sha256": "145eba049763f1c4f289f2b0c7b3f5309efef43982358234c347463716475afb"
+      "sha256": "6adec92bb3ffdc2e2d2f6ceb2e80525f886214f537ad0382d0656add1aebb52c"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/south_yorkshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "488e84cae6c34db2bbb45811f035a0849db2512b7699328ff534f75ae26037c0"
+      "sha256": "bb27ffca35250de20c8042e0eb2b387aac66c0b0b8371f03469d53f0f113f429"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "88c4a9cd72fdd68f0c8bbe1a4111dca17283b8e9fbb107f2007ece7ca4f8ccaa"
+      "sha256": "e601bf9533864a38ac2f170adfc3f59ce2c96950d9e1ccdae6fa7cc39d44227f"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/derbyshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "2fe9a9aff141e2c08bdb36bd0c4953a128a4dd23f9b60d44bb103022489ee243"
+      "sha256": "b8565e10ffa595c919ee856a7fc596b431cd396900e5e451fa00cfe33a3ae10d"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/northamptonshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "61a00e606042602c47784fe7498595faa6169d1a403df056fe6acba1ef2dae7d"
+      "sha256": "a49810e7b4ae46f0cbfa47e474d5d14ea55a6eea322e582b4e70c2fc3848421e"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/hampshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "88fa5992d2b028c0e7f39761d098c2bfb9def4bb0c03d830df6fa02d1fa802e0"
+      "sha256": "403b903e0f0543ab6f072d9356d3ca98ad6ee3207aa8493e7bedbc92fdabf613"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/shropshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "81c97fe95024e0962d6884102fb862a3983c2275868ac8da32a44d5416492a8a"
+      "sha256": "416c16a85b4a2d12ab5a367676f4875cc95196b6bff7204f35537a4289954216"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/stoke_and_staffordshire/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "18e6a3586524700eacb997edbb928b70db4537fccebe504bed224b5c88b43296"
+      "sha256": "f9c40922dafa721da808578306f67a9b538a2d337be3aa7ff34be1e981abc01b"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/hereford_and_worcester/rss.xml",
       "status": "ok",
       "items": 0,
-      "sha256": "fa8011424c5a7b9397c0d69a8fc0a806db9a99fca7bacd5f75fa3c55d940e50d"
+      "sha256": "4199361291c0c231876803e784aeec5cd6250318d25aa99ef1800704da9ef430"
     }
   ],
   "limits": {
